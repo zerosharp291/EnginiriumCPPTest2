@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EnginiriumCPPTest2/EnginiriumCPPTest2.vcxproj" Id="a5656a3c-5710-4466-93c8-0b82bfec658a" />
+</Solution>
